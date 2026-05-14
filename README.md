@@ -54,3 +54,7 @@ Password: admin
 ## Repository Description
 
 Hospital Management System built with Java Swing for managing doctors, appointments, users, donors, and hospital records.
+
+## Contributor
+
+- firoz5496ahmed-stack
